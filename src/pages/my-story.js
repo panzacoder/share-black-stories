@@ -4,10 +4,7 @@ import Layout from "../components/Layout";
 
 const Typeform = loadable(() => import("../components/Typeform"));
 
-const Survey = () => (
-  <Layout>
-    <Typeform url="https://jacobshebert.typeform.com/to/yjJYPjQM" />
-  </Layout>
-);
+const Survey = () => <Layout></Layout>;
 
+// <Typeform url="https://jacobshebert.typeform.com/to/yjJYPjQM" />
 export default Survey;
